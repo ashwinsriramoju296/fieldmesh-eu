@@ -1,3 +1,5 @@
+# fieldmesh-eu
+
 <p align="center">
   <img src="https://github.com/pyvista/pyvista/raw/main/doc/source/_static/pyvista_logo.svg" alt="PyVista" width="400" />
 </p>
@@ -220,7 +222,7 @@ If you use PyVista in scientific research, please cite the
 **Quality:**
 [![codacy](https://app.codacy.com/project/badge/Grade/779ac6aed37548839384acfc0c1aab44)](https://app.codacy.com/gh/pyvista/pyvista/dashboard)
 [![codecov](https://codecov.io/gh/pyvista/pyvista/branch/main/graph/badge.svg)](https://app.codecov.io/gh/pyvista/pyvista)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff/main/assets/badge/v2.json)
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat)](https://github.com/prettier/prettier)
 
 **Activity:**

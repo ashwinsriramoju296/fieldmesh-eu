@@ -36,7 +36,7 @@ description = '3D visualization and mesh analysis for science and engineering.'
 dynamic = ['version']
 keywords = ['mesh', 'numpy', 'plotting', 'vtk']
 license = 'MIT'
-name = 'pyvista'
+name = 'fieldmesh-eu'
 readme = 'README.md'
 requires-python = '>=3.11'
 
@@ -60,7 +60,7 @@ pinned = [ # Pinned versions of core dependencies
   'filelock<4.4.0', # not a core dep; serializes parallel example downloads
   'matplotlib<3.11.3',
   'numpy<2.5.4',
-  'pillow>=13.0.0,<13.1.0', # GHSA-pchr-8j38-3x4p, GHSA-58r4-6rv3-gfh8, GHSA-p4wg-p73j-c528, GHSA-q45j-58j2-45rg, GHSA-8g5g-8vmr-9782: <13.0.0 vulnerable, patched in 13.0.0
+  'pillow>=13.0.0,<13.1.0', # GHSA-pchr-8j38-3x4p, GHSA-58r4-6rv3-gfh8, GHSA-p4wg-p73j-c528, GHSA-8g5g-8vmr-9782: <13.0.0 vulnerable, patched in 13.0.0
   'pooch<1.10.0',
   'pyobjc-framework-Cocoa<13.2.0; sys_platform == "darwin"',
   'scooby>=0.11.2,<0.13.0',
@@ -333,7 +333,7 @@ markers = [
   'skip_check_gc: Disable the autouse check_gc fixture for this test.',
   'skip_egl(reason="Test fails when using OSMesa/EGL VTK build"): skip test for OSMesa/EGL.',
   'skip_mac(reason="Test fails on MacOS", machine=None, processor=None): skip test for MacOS and specific architectures if needed',
-  'skip_python(at_least, reason="..."): skip this test on Python `at_least` (a version tuple) and newer, e.g. while a test dependency has no wheel for it.',
+  'skip_python(at_least, reason="..."): skip test on Python `at_least` (a version tuple) and newer, e.g. while a test dependency has no wheel for it.',
   'skip_vtk_backend(backend, reason="..."): skip test when `pyvista.vtk_backend()` is `backend` (e.g. `cvista`). Use for behaviour that genuinely differs on an alternative VTK build -- attach it to the test itself, with a reason naming what diverges.',
   'skip_vtk_output_check(reason="..."): disable the autouse fail_on_vtk_output fixture for this test, for a test whose point is unreadable input, where the messages depend on which readers the VTK build ships. `reason` is required and says why.',
   'skip_windows(reason="Test fails on Windows"): skip test for windows.',
@@ -348,7 +348,6 @@ doc_failed_image_dir = '_doc_failed_test_images'
 doc_generated_image_dir = '_doc_generated_test_images'
 doc_image_cache_dir = 'tests/doc/doc_image_cache'
 doc_image_format = 'jpg'
-doc_images_dir = 'doc/_build/html/_images'
 failed_image_dir = '_failed_test_images'
 generated_image_dir = '_generated_test_images'
 image_cache_dir = 'tests/plotting/image_cache'
@@ -646,7 +645,7 @@ pyvista = "pv"
   'E402',
   'INP',
   'PLC0415',
-  'PLC0415', # https://github.com/pyvista/pyvista/pull/7676
+  'PLC0415', # https://github.com/pyvista/pyvista/pull/6019
   'S101',
   'SIM115',
   'T20',
